@@ -1,0 +1,818 @@
+[
+ {
+  "repo": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "stars": 334275,
+  "category": "productivity",
+  "description": "★33.4万 · 智能体技能框架与软件开发方法论",
+  "install": "npx skills add obra/superpowers"
+ },
+ {
+  "repo": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "stars": 206391,
+  "category": "productivity",
+  "description": "★20.6万 · 让AI像最懒的资深工程师一样写代码：能不写就不写",
+  "install": "npx skills add DietrichGebert/ponytail"
+ },
+ {
+  "repo": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "stars": 205399,
+  "category": "productivity",
+  "description": "★20.5万 · Anthropic官方Agent Skills仓库",
+  "install": "npx skills add anthropics/skills"
+ },
+ {
+  "repo": "Shubhamsaboo/awesome-llm-apps",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "stars": 147139,
+  "category": "collections",
+  "description": "★14.7万 · 100+ AI智能体、技能与RAG应用合集",
+  "install": "npx skills add Shubhamsaboo/awesome-llm-apps"
+ },
+ {
+  "repo": "garrytan/gstack",
+  "url": "https://github.com/garrytan/gstack",
+  "stars": 142792,
+  "category": "productivity",
+  "description": "★14.3万 · 让AI写的代码可信：审查、QA、危险命令拦截",
+  "install": "npx skills add garrytan/gstack"
+ },
+ {
+  "repo": "Leonxlnx/taste-skill",
+  "url": "https://github.com/Leonxlnx/taste-skill",
+  "stars": 126662,
+  "category": "productivity",
+  "description": "★12.7万 · 给编程智能体加审美：艺术指导与参考图",
+  "install": "npx skills add Leonxlnx/taste-skill"
+ },
+ {
+  "repo": "pbakaus/impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "stars": 123357,
+  "category": "productivity",
+  "description": "★12.3万 · 编程智能体的设计词汇库，界面打磨",
+  "install": "npx skills add pbakaus/impeccable"
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "stars": 123222,
+  "category": "productivity",
+  "description": "★12.3万 · 生产级工程技能：先写规格再拆任务",
+  "install": "npx skills add addyosmani/agent-skills"
+ },
+ {
+  "repo": "thedotmack/claude-mem",
+  "url": "https://github.com/thedotmack/claude-mem",
+  "stars": 122102,
+  "category": "productivity",
+  "description": "★12.2万 · 跨会话持久记忆，记住智能体做过的事",
+  "install": "npx skills add thedotmack/claude-mem"
+ },
+ {
+  "repo": "nexu-io/open-design",
+  "url": "https://github.com/nexu-io/open-design",
+  "stars": 111401,
+  "category": "video",
+  "description": "★11.1万 · 协作式AI设计工作台，动效与设计稿",
+  "install": "npx skills add nexu-io/open-design"
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "stars": 105026,
+  "category": "short-drama",
+  "description": "★10.5万 · 把想法/代码变成交互式图表与一页图",
+  "install": "npx skills add tt-a1i/archify"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "stars": 96956,
+  "category": "video",
+  "description": "★9.7万 · 开源AI视频编辑器：用写网页的方式剪视频",
+  "install": "npx skills add heygen-com/hyperframes"
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "url": "https://github.com/Egonex-AI/Understand-Anything",
+  "stars": 95756,
+  "category": "productivity",
+  "description": "★9.6万 · 把代码变成交互式知识图谱",
+  "install": "npx skills add Egonex-AI/Understand-Anything"
+ },
+ {
+  "repo": "OpenMontageInc/OpenMontage",
+  "url": "https://github.com/OpenMontageInc/OpenMontage",
+  "stars": 86079,
+  "category": "video",
+  "description": "★8.6万 · 智能体视频制作系统：12条流水线100+工具",
+  "install": "npx skills add OpenMontageInc/OpenMontage"
+ },
+ {
+  "repo": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "stars": 82980,
+  "category": "productivity",
+  "description": "★8.3万 · 多阶段安全审计技能（Cloudflare出品）",
+  "install": "npx skills add cloudflare/security-audit-skill"
+ },
+ {
+  "repo": "mvanhorn/last30days-skill",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "stars": 81770,
+  "category": "video",
+  "description": "★8.2万 · 选题神器：查遍Reddit/X/YouTube近30天热点",
+  "install": "npx skills add mvanhorn/last30days-skill"
+ },
+ {
+  "repo": "ComposioHQ/awesome-claude-skills",
+  "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+  "stars": 81182,
+  "category": "collections",
+  "description": "★8.1万 · 1000+技能总清单，按用途分类",
+  "install": "npx skills add ComposioHQ/awesome-claude-skills"
+ },
+ {
+  "repo": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "stars": 80214,
+  "category": "collections",
+  "description": "★8.0万 · 编辑级图表设计技能",
+  "install": "npx skills add cathrynlavery/diagram-design"
+ },
+ {
+  "repo": "blader/humanizer",
+  "url": "https://github.com/blader/humanizer",
+  "stars": 77934,
+  "category": "operations",
+  "description": "★7.8万 · 去AI味：把文案改成人话",
+  "install": "npx skills add blader/humanizer"
+ },
+ {
+  "repo": "code-yeongyu/oh-my-openagent",
+  "url": "https://github.com/code-yeongyu/oh-my-openagent",
+  "stars": 71351,
+  "category": "productivity",
+  "description": "★7.1万 · 多智能体编排框架",
+  "install": "npx skills add code-yeongyu/oh-my-openagent"
+ },
+ {
+  "repo": "ayghri/i-have-adhd",
+  "url": "https://github.com/ayghri/i-have-adhd",
+  "stars": 65167,
+  "category": "productivity",
+  "description": "★6.5万 · 让智能体输出对ADHD友好的简洁答案",
+  "install": "npx skills add ayghri/i-have-adhd"
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "stars": 64933,
+  "category": "operations",
+  "description": "★6.5万 · 营销技能包：转化、文案、SEO、增长",
+  "install": "npx skills add coreyhaines31/marketingskills"
+ },
+ {
+  "repo": "emilkowalski/skills",
+  "url": "https://github.com/emilkowalski/skills",
+  "stars": 63446,
+  "category": "productivity",
+  "description": "★6.3万 · 设计师与工程师技能包",
+  "install": "npx skills add emilkowalski/skills"
+ },
+ {
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "stars": 59841,
+  "category": "collections",
+  "description": "★6.0万 · 把智能体变成AI科学家：科研技能库",
+  "install": "npx skills add K-Dense-AI/scientific-agent-skills"
+ },
+ {
+  "repo": "hesreallyhim/awesome-claude-code",
+  "url": "https://github.com/hesreallyhim/awesome-claude-code",
+  "stars": 59559,
+  "category": "collections",
+  "description": "★6.0万 · Claude Code精选资源合集",
+  "install": "npx skills add hesreallyhim/awesome-claude-code"
+ },
+ {
+  "repo": "alibaba/open-code-review",
+  "url": "https://github.com/alibaba/open-code-review",
+  "stars": 58607,
+  "category": "productivity",
+  "description": "★5.9万 · 阿里开源代码审查工具",
+  "install": "npx skills add alibaba/open-code-review"
+ },
+ {
+  "repo": "obsidianmd/obsidian-skills",
+  "url": "https://github.com/obsidianmd/obsidian-skills",
+  "stars": 57000,
+  "category": "productivity",
+  "description": "★5.7万 · 让智能体操作Obsidian笔记与Markdown",
+  "install": "npx skills add obsidianmd/obsidian-skills"
+ },
+ {
+  "repo": "VoltAgent/awesome-openclaw-skills",
+  "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+  "stars": 54146,
+  "category": "collections",
+  "description": "★5.4万 · OpenClaw技能合集，5400+技能分类",
+  "install": "npx skills add VoltAgent/awesome-openclaw-skills"
+ },
+ {
+  "repo": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "stars": 50986,
+  "category": "collections",
+  "description": "★5.1万 · 3000+通用智能体技能库，一键安装",
+  "install": "npx skills add sickn33/agentic-awesome-skills"
+ },
+ {
+  "repo": "wshobson/agents",
+  "url": "https://github.com/wshobson/agents",
+  "stars": 43316,
+  "category": "collections",
+  "description": "★4.3万 · Claude Code插件/智能体/技能/命令合集",
+  "install": "npx skills add wshobson/agents"
+ },
+ {
+  "repo": "vercel-labs/skills",
+  "url": "https://github.com/vercel-labs/skills",
+  "stars": 42676,
+  "category": "productivity",
+  "description": "★4.3万 · 官方技能安装工具：npx skills",
+  "install": "npx skills add vercel-labs/skills"
+ },
+ {
+  "repo": "github/awesome-copilot",
+  "url": "https://github.com/github/awesome-copilot",
+  "stars": 41904,
+  "category": "collections",
+  "description": "★4.2万 · GitHub官方Copilot技能与配置合集",
+  "install": "npx skills add github/awesome-copilot"
+ },
+ {
+  "repo": "alchaincyf/nuwa-skill",
+  "url": "https://github.com/alchaincyf/nuwa-skill",
+  "stars": 39935,
+  "category": "productivity",
+  "description": "★4.0万 · 女娲.skill：蒸馏任何人的思维方式成技能",
+  "install": "npx skills add alchaincyf/nuwa-skill"
+ },
+ {
+  "repo": "virgiliojr94/book-to-skill",
+  "url": "https://github.com/virgiliojr94/book-to-skill",
+  "stars": 39900,
+  "category": "productivity",
+  "description": "★4.0万 · 把书和文档变成可调用的技能",
+  "install": "npx skills add virgiliojr94/book-to-skill"
+ },
+ {
+  "repo": "VoltAgent/awesome-agent-skills",
+  "url": "https://github.com/VoltAgent/awesome-agent-skills",
+  "stars": 37885,
+  "category": "collections",
+  "description": "★3.8万 · 1000+智能体技能精选合集",
+  "install": "npx skills add VoltAgent/awesome-agent-skills"
+ },
+ {
+  "repo": "elementalsouls/Claude-BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "stars": 36175,
+  "category": "productivity",
+  "description": "★3.6万 · 漏洞挖掘与红队技能包（85个技能）",
+  "install": "npx skills add elementalsouls/Claude-BugHunter"
+ },
+ {
+  "repo": "vercel-labs/agent-skills",
+  "url": "https://github.com/vercel-labs/agent-skills",
+  "stars": 35602,
+  "category": "collections",
+  "description": "★3.6万 · Vercel官方技能合集",
+  "install": "npx skills add vercel-labs/agent-skills"
+ },
+ {
+  "repo": "davila7/claude-code-templates",
+  "url": "https://github.com/davila7/claude-code-templates",
+  "stars": 34878,
+  "category": "collections",
+  "description": "★3.5万 · Claude Code组件注册表与CLI",
+  "install": "npx skills add davila7/claude-code-templates"
+ },
+ {
+  "repo": "topoteretes/cognee",
+  "url": "https://github.com/topoteretes/cognee",
+  "stars": 33879,
+  "category": "productivity",
+  "description": "★3.4万 · 智能体持久记忆平台",
+  "install": "npx skills add topoteretes/cognee"
+ },
+ {
+  "repo": "alchaincyf/huashu-design",
+  "url": "https://github.com/alchaincyf/huashu-design",
+  "stars": 31834,
+  "category": "operations",
+  "description": "★3.2万 · 一句话出设计稿：网页/App原型/小红书图文/PPT",
+  "install": "npx skills add alchaincyf/huashu-design"
+ },
+ {
+  "repo": "op7418/guizang-ppt-skill",
+  "url": "https://github.com/op7418/guizang-ppt-skill",
+  "stars": 31016,
+  "category": "operations",
+  "description": "★3.1万 · 生成杂志风/Swiss风HTML幻灯片",
+  "install": "npx skills add op7418/guizang-ppt-skill"
+ },
+ {
+  "repo": "alirezarezvani/claude-skills",
+  "url": "https://github.com/alirezarezvani/claude-skills",
+  "stars": 31015,
+  "category": "short-drama",
+  "description": "★3.1万 · 410个技能与120+智能体大合集",
+  "install": "npx skills add alirezarezvani/claude-skills"
+ },
+ {
+  "repo": "wheresryan22/anatomy",
+  "url": "https://github.com/wheresryan22/anatomy",
+  "stars": 30720,
+  "category": "productivity",
+  "description": "★3.1万 · 生成精细等距插画的技能",
+  "install": "npx skills add wheresryan22/anatomy"
+ },
+ {
+  "repo": "NVIDIA/SkillSpector",
+  "url": "https://github.com/NVIDIA/SkillSpector",
+  "stars": 29080,
+  "category": "productivity",
+  "description": "★2.9万 · 技能安全扫描器：查恶意模式（NVIDIA）",
+  "install": "npx skills add NVIDIA/SkillSpector"
+ },
+ {
+  "repo": "phuryn/pm-skills",
+  "url": "https://github.com/phuryn/pm-skills",
+  "stars": 28594,
+  "category": "collections",
+  "description": "★2.9万 · 产品经理技能市场：100+技能",
+  "install": "npx skills add phuryn/pm-skills"
+ },
+ {
+  "repo": "OthmanAdi/planning-with-files",
+  "url": "https://github.com/OthmanAdi/planning-with-files",
+  "stars": 28420,
+  "category": "collections",
+  "description": "★2.8万 · 文件式持久规划，长任务防崩",
+  "install": "npx skills add OthmanAdi/planning-with-files"
+ },
+ {
+  "repo": "JimLiu/baoyu-skills",
+  "url": "https://github.com/JimLiu/baoyu-skills",
+  "stars": 28272,
+  "category": "productivity",
+  "description": "★2.8万 · 宝玉技能集",
+  "install": "npx skills add JimLiu/baoyu-skills"
+ },
+ {
+  "repo": "agentskills/agentskills",
+  "url": "https://github.com/agentskills/agentskills",
+  "stars": 27961,
+  "category": "productivity",
+  "description": "★2.8万 · Agent Skills官方规范与文档",
+  "install": "npx skills add agentskills/agentskills"
+ },
+ {
+  "repo": "heydamir/unslop",
+  "url": "https://github.com/heydamir/unslop",
+  "stars": 27220,
+  "category": "productivity",
+  "description": "★2.7万 · 把AI味UI改成真设计界面",
+  "install": "npx skills add heydamir/unslop"
+ },
+ {
+  "repo": "titanwings/distilly",
+  "url": "https://github.com/titanwings/distilly",
+  "stars": 27057,
+  "category": "productivity",
+  "description": "★2.7万 · 把人的思维蒸馏成可复用技能",
+  "install": "npx skills add titanwings/distilly"
+ },
+ {
+  "repo": "lemomo-ai/lemo-opuscar",
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "stars": 26633,
+  "category": "video",
+  "description": "★2.7万 · 99种电影风格工具箱（代码生成）",
+  "install": "npx skills add lemomo-ai/lemo-opuscar"
+ },
+ {
+  "repo": "google/skills",
+  "url": "https://github.com/google/skills",
+  "stars": 25733,
+  "category": "productivity",
+  "description": "★2.6万 · Google产品与技术官方技能",
+  "install": "npx skills add google/skills"
+ },
+ {
+  "repo": "google/elephant-goldfish-model",
+  "url": "https://github.com/google/elephant-goldfish-model",
+  "stars": 25721,
+  "category": "productivity",
+  "description": "★2.6万 · Open-source plugin for designing and reviewing software with agents",
+  "install": "npx skills add google/elephant-goldfish-model"
+ },
+ {
+  "repo": "Vincentwei1021/video-shotcraft",
+  "url": "https://github.com/Vincentwei1021/video-shotcraft",
+  "stars": 25556,
+  "category": "video",
+  "description": "★2.6万 · AI视频技能：电影感产品宣传片（Remotion）",
+  "install": "npx skills add Vincentwei1021/video-shotcraft"
+ },
+ {
+  "repo": "latent-spaces/brag",
+  "url": "https://github.com/latent-spaces/brag",
+  "stars": 23647,
+  "category": "video",
+  "description": "★2.4万 · 把刚做的项目变成可分享的发布视频",
+  "install": "npx skills add latent-spaces/brag"
+ },
+ {
+  "repo": "KKKKhazix/khazix-skills",
+  "url": "https://github.com/KKKKhazix/khazix-skills",
+  "stars": 22843,
+  "category": "collections",
+  "description": "★2.3万 · 卡兹克开源技能合集：定目标、洁癖整理等",
+  "install": "npx skills add KKKKhazix/khazix-skills"
+ },
+ {
+  "repo": "liyupi/ai-guide",
+  "url": "https://github.com/liyupi/ai-guide",
+  "stars": 22712,
+  "category": "collections",
+  "description": "★2.3万 · 鱼皮AI资源大全与Vibe Coding教程",
+  "install": "npx skills add liyupi/ai-guide"
+ },
+ {
+  "repo": "microsoft/SkillOpt",
+  "url": "https://github.com/microsoft/SkillOpt",
+  "stars": 19711,
+  "category": "productivity",
+  "description": "★2.0万 · 技能优化器：训练可复用技能（微软）",
+  "install": "npx skills add microsoft/SkillOpt"
+ },
+ {
+  "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "stars": 18497,
+  "category": "collections",
+  "description": "★1.8万 · 上下文工程与多智能体架构技能合集",
+  "install": "npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering"
+ },
+ {
+  "repo": "janestreet/agent_skills",
+  "url": "https://github.com/janestreet/agent_skills",
+  "stars": 17490,
+  "category": "productivity",
+  "description": "★1.7万 · Jane Street智能体技能",
+  "install": "npx skills add janestreet/agent_skills"
+ },
+ {
+  "repo": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "stars": 17125,
+  "category": "collections",
+  "description": "★1.7万 · Stitch设计工具技能库",
+  "install": "npx skills add google-labs-code/stitch-skills"
+ },
+ {
+  "repo": "nidhinjs/prompt-master",
+  "url": "https://github.com/nidhinjs/prompt-master",
+  "stars": 16690,
+  "category": "productivity",
+  "description": "★1.7万 · 给任何AI工具写准提示词的技能",
+  "install": "npx skills add nidhinjs/prompt-master"
+ },
+ {
+  "repo": "travisvn/awesome-claude-skills",
+  "url": "https://github.com/travisvn/awesome-claude-skills",
+  "stars": 16028,
+  "category": "collections",
+  "description": "★1.6万 · Claude技能精选清单",
+  "install": "npx skills add travisvn/awesome-claude-skills"
+ },
+ {
+  "repo": "yusufkaraaslan/Skill_Seekers",
+  "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+  "stars": 15426,
+  "category": "collections",
+  "description": "★1.5万 · 把文档网站/仓库/PDF转成技能",
+  "install": "npx skills add yusufkaraaslan/Skill_Seekers"
+ },
+ {
+  "repo": "Orchestra-Research/AI-Research-SKILLs",
+  "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+  "stars": 15076,
+  "category": "collections",
+  "description": "★1.5万 · AI研究与工程技能库",
+  "install": "npx skills add Orchestra-Research/AI-Research-SKILLs"
+ },
+ {
+  "repo": "NevaMind-AI/memU",
+  "url": "https://github.com/NevaMind-AI/memU",
+  "stars": 14666,
+  "category": "productivity",
+  "description": "★1.5万 · 跨智能体个人记忆",
+  "install": "npx skills add NevaMind-AI/memU"
+ },
+ {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+  "stars": 13775,
+  "category": "collections",
+  "description": "★1.4万 · 游戏开发技能合集（Godot/Unity/Unreal）",
+  "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills"
+ },
+ {
+  "repo": "jakubkrehel/skills",
+  "url": "https://github.com/jakubkrehel/skills",
+  "stars": 13738,
+  "category": "collections",
+  "description": "★1.4万 · 界面开发技能合集",
+  "install": "npx skills add jakubkrehel/skills"
+ },
+ {
+  "repo": "kangarooking/cangjie-skill",
+  "url": "https://github.com/kangarooking/cangjie-skill",
+  "stars": 13613,
+  "category": "video",
+  "description": "★1.4万 · 仓颉：把书/长视频/播客蒸馏成技能",
+  "install": "npx skills add kangarooking/cangjie-skill"
+ },
+ {
+  "repo": "Jeffallan/claude-skills",
+  "url": "https://github.com/Jeffallan/claude-skills",
+  "stars": 12624,
+  "category": "productivity",
+  "description": "★1.3万 · 72个全栈开发技能",
+  "install": "npx skills add Jeffallan/claude-skills"
+ },
+ {
+  "repo": "Jakeschincariol/instagram-agent-skill",
+  "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "stars": 12512,
+  "category": "operations",
+  "description": "★1.3万 · 运营Instagram账号的13个技能",
+  "install": "npx skills add Jakeschincariol/instagram-agent-skill"
+ },
+ {
+  "repo": "SnailSploit/Claude-Red",
+  "url": "https://github.com/SnailSploit/Claude-Red",
+  "stars": 11971,
+  "category": "collections",
+  "description": "★1.2万 · 进攻性安全技能库",
+  "install": "npx skills add SnailSploit/Claude-Red"
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "stars": 11755,
+  "category": "operations",
+  "description": "★1.2万 · SEO审计与关键词技能",
+  "install": "npx skills add Ryze-AI-Adgent/open-seo-mcp-claude-skills"
+ },
+ {
+  "repo": "Jakeschincariol/replica-skill",
+  "url": "https://github.com/Jakeschincariol/replica-skill",
+  "stars": 11751,
+  "category": "productivity",
+  "description": "★1.2万 · 克隆任意App：逆向、重建、测试",
+  "install": "npx skills add Jakeschincariol/replica-skill"
+ },
+ {
+  "repo": "chuspeeism/dashi-ppt-skill",
+  "url": "https://github.com/chuspeeism/dashi-ppt-skill",
+  "stars": 11612,
+  "category": "productivity",
+  "description": "★1.2万 · 生成可编辑多主题演示文稿",
+  "install": "npx skills add chuspeeism/dashi-ppt-skill"
+ },
+ {
+  "repo": "nicobailon/visual-explainer",
+  "url": "https://github.com/nicobailon/visual-explainer",
+  "stars": 11595,
+  "category": "productivity",
+  "description": "★1.2万 · 生成图表/差异审查HTML页面与幻灯片",
+  "install": "npx skills add nicobailon/visual-explainer"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "url": "https://github.com/Jakeschincariol/day-trader-skill",
+  "stars": 11270,
+  "category": "operations",
+  "description": "★1.1万 · 日内交易技能：扫图、追新闻",
+  "install": "npx skills add Jakeschincariol/day-trader-skill"
+ },
+ {
+  "repo": "Agents365-ai/drawio-skill",
+  "url": "https://github.com/Agents365-ai/drawio-skill",
+  "stars": 11172,
+  "category": "productivity",
+  "description": "★1.1万 · 自然语言生成drawio图表",
+  "install": "npx skills add Agents365-ai/drawio-skill"
+ },
+ {
+  "repo": "alchaincyf/zhangxuefeng-skill",
+  "url": "https://github.com/alchaincyf/zhangxuefeng-skill",
+  "stars": 10879,
+  "category": "productivity",
+  "description": "★1.1万 · 张雪峰认知操作系统：志愿/考研/职业规划",
+  "install": "npx skills add alchaincyf/zhangxuefeng-skill"
+ },
+ {
+  "repo": "BehiSecc/awesome-claude-skills",
+  "url": "https://github.com/BehiSecc/awesome-claude-skills",
+  "stars": 10538,
+  "category": "collections",
+  "description": "★1.1万 · Claude技能精选清单",
+  "install": "npx skills add BehiSecc/awesome-claude-skills"
+ },
+ {
+  "repo": "kaomei/stickman-video-director",
+  "url": "https://github.com/kaomei/stickman-video-director",
+  "stars": 10327,
+  "category": "short-drama",
+  "description": "★1.0万 · 把剧本变成火柴人动画视频",
+  "install": "npx skills add kaomei/stickman-video-director"
+ },
+ {
+  "repo": "anbeime/skill",
+  "url": "https://github.com/anbeime/skill",
+  "stars": 10268,
+  "category": "collections",
+  "description": "★1.0万 · 技能商店：精选技能包+自动抓取上万技能",
+  "install": "npx skills add anbeime/skill"
+ },
+ {
+  "repo": "MengTo/Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "stars": 9570,
+  "category": "productivity",
+  "description": "★9570 · 设计师与构建者技能包",
+  "install": "npx skills add MengTo/Skills"
+ },
+ {
+  "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+  "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "stars": 9256,
+  "category": "operations",
+  "description": "★9256 · 49个营销技能",
+  "install": "npx skills add Ryze-AI-Adgent/marketing-engineering-skills"
+ },
+ {
+  "repo": "zenstory-ai/oh-story-claudecode",
+  "url": "https://github.com/zenstory-ai/oh-story-claudecode",
+  "stars": 9217,
+  "category": "short-drama",
+  "description": "★9217 · 网文写作技能包：扫榜/大纲/连载/去AI味/封面",
+  "install": "npx skills add zenstory-ai/oh-story-claudecode"
+ },
+ {
+  "repo": "WenyuChiou/awesome-agentic-ai-zh",
+  "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+  "stars": 9182,
+  "category": "collections",
+  "description": "★9182 · 智能体AI三语学习路线图",
+  "install": "npx skills add WenyuChiou/awesome-agentic-ai-zh"
+ },
+ {
+  "repo": "Jakeschincariol/youtube-agent-skill",
+  "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+  "stars": 9076,
+  "category": "short-drama",
+  "description": "★9076 · 运营YouTube频道的11个技能",
+  "install": "npx skills add Jakeschincariol/youtube-agent-skill"
+ },
+ {
+  "repo": "ScrapeCreators/social-media-research-skills",
+  "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+  "stars": 8985,
+  "category": "video",
+  "description": "★8985 · 社媒研究技能：爆款帖/评论挖掘/竞品",
+  "install": "npx skills add ScrapeCreators/social-media-research-skills"
+ },
+ {
+  "repo": "remotion-dev/skills",
+  "url": "https://github.com/remotion-dev/skills",
+  "stars": 8931,
+  "category": "video",
+  "description": "★8931 · Remotion官方技能",
+  "install": "npx skills add remotion-dev/skills"
+ },
+ {
+  "repo": "kaankiziltug/logo-design-skill",
+  "url": "https://github.com/kaankiziltug/logo-design-skill",
+  "stars": 8749,
+  "category": "collections",
+  "description": "★8749 · Logo设计技能",
+  "install": "npx skills add kaankiziltug/logo-design-skill"
+ },
+ {
+  "repo": "alchaincyf/huashu-art-motion",
+  "url": "https://github.com/alchaincyf/huashu-art-motion",
+  "stars": 8387,
+  "category": "video",
+  "description": "★8387 · 艺术动画技能：35种艺术风格让画动起来",
+  "install": "npx skills add alchaincyf/huashu-art-motion"
+ },
+ {
+  "repo": "deanpeters/Product-Manager-Skills",
+  "url": "https://github.com/deanpeters/Product-Manager-Skills",
+  "stars": 8299,
+  "category": "productivity",
+  "description": "★8299 · 产品管理技能框架",
+  "install": "npx skills add deanpeters/Product-Manager-Skills"
+ },
+ {
+  "repo": "Oldcircle/geo-sleuth",
+  "url": "https://github.com/Oldcircle/geo-sleuth",
+  "stars": 8291,
+  "category": "collections",
+  "description": "★8291 · 照片定位技能：找出照片拍摄地点",
+  "install": "npx skills add Oldcircle/geo-sleuth"
+ },
+ {
+  "repo": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "stars": 8148,
+  "category": "productivity",
+  "description": "★8148 · 把流程/想法设计成工作区结构",
+  "install": "npx skills add RinDig/icm-architect"
+ },
+ {
+  "repo": "eternityspring/shuohao-skills",
+  "url": "https://github.com/eternityspring/shuohao-skills",
+  "stars": 7543,
+  "category": "short-drama",
+  "description": "★7543 · AI短剧制作技能集：拆角色/大纲/剧本/分镜",
+  "install": "npx skills add eternityspring/shuohao-skills"
+ },
+ {
+  "repo": "alchaincyf/darwin-skill",
+  "url": "https://github.com/alchaincyf/darwin-skill",
+  "stars": 7210,
+  "category": "productivity",
+  "description": "★7210 · 达尔文：让技能自我进化的系统",
+  "install": "npx skills add alchaincyf/darwin-skill"
+ },
+ {
+  "repo": "QingYunA/answer-me-with-html",
+  "url": "https://github.com/QingYunA/answer-me-with-html",
+  "stars": 6871,
+  "category": "productivity",
+  "description": "★6871 · 用一页HTML回答难题的技能",
+  "install": "npx skills add QingYunA/answer-me-with-html"
+ },
+ {
+  "repo": "joeseesun/qiaomu-anything-to-notebooklm",
+  "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
+  "stars": 6647,
+  "category": "video",
+  "description": "★6647 · 多源内容处理进NotebookLM（支持微信文章）",
+  "install": "npx skills add joeseesun/qiaomu-anything-to-notebooklm"
+ },
+ {
+  "repo": "sergebulaev/linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "stars": 6465,
+  "category": "operations",
+  "description": "★6465 · LinkedIn运营技能12个",
+  "install": "npx skills add sergebulaev/linkedin-skills"
+ },
+ {
+  "repo": "mromidev/claude-animated-shorts",
+  "url": "https://github.com/mromidev/claude-animated-shorts",
+  "stars": 6460,
+  "category": "short-drama",
+  "description": "★6460 · 病毒式动画短片技能（2D角色3D世界）",
+  "install": "npx skills add mromidev/claude-animated-shorts"
+ },
+ {
+  "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+  "url": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill",
+  "stars": 1669,
+  "category": "ecommerce",
+  "description": "★1669 · 电商视觉文案SOP：小白做出资深商品图",
+  "install": "npx skills add feichanggege/ecommerce-visual-copywriting-skill"
+ },
+ {
+  "repo": "nexscope-ai/eCommerce-Skills",
+  "url": "https://github.com/nexscope-ai/eCommerce-Skills",
+  "stars": 1651,
+  "category": "ecommerce",
+  "description": "★1651 · 电商技能：选品/营销自动化/供应链",
+  "install": "npx skills add nexscope-ai/eCommerce-Skills"
+ }
+]
